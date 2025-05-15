@@ -3,7 +3,7 @@ Detach `-d` (no prompt offered) with terminal `-t` and keep alive `-i`, `-p` to 
 docker run --rm -it -d -p 6666:22 --privileged marekbykowski/yocto-qemu-simics:nanbield-rc0.0
 ```
 
-Same but do not detach (no terminal is offered)
+Same but do not detach (no prompt terminal is offered)
 ```
 docker run --rm -it -p 6666:22 --privileged marekbykowski/yocto-qemu-simics:nanbield-rc0.0
 ```
