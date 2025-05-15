@@ -8,8 +8,9 @@ Same but do not detach (no prompt terminal is offered)
 docker run --rm -it -p 6666:22 --privileged marekbykowski/<image>:<tag>
 ```
 
-This `docker` runs a `supervise` command, `ctrl+c` to exit the image
+This `docker` runs a `supervise` command. `ssh` with port `6666`, `vnc` with `6667` and `novnc` with `6080`.  
+ctrl+c` to exit the image
 ```
-docker run --rm -p 6666:22 -p 6667:5900 --privileged marekbykowski/<image>:<tag>
+docker run --rm -p 6666:22 -p 6667:5900 -p 6080:6080 --privileged marekbykowski/<image>:<tag>
 ```
 
