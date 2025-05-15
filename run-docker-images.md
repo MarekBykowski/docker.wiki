@@ -10,6 +10,6 @@ docker run --rm -it -p 6666:22 --privileged marekbykowski/<image>:<tag>
 
 This `docker` runs a `supervise` command, `ctrl+c` to exit the image
 ```
-docker run --rm -p 6666:22 -p 6667:5900 --privileged <image>:<tag>
+docker run --rm -p 6666:22 -p 6667:5900 --privileged marekbykowski/<image>:<tag>
 ```
 
