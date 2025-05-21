@@ -1,3 +1,3 @@
 ```
-docker build -t <build_name> <path to Dockerfile>
+docker build -t <image:tag> <path to Dockerfile>
 ```
