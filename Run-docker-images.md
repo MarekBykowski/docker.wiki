@@ -16,7 +16,7 @@ docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 
 Screen resolution
 ```
-docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged
+docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 
 `XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x24`
