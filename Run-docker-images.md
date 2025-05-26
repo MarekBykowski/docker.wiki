@@ -19,7 +19,7 @@ Screen resolution
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged
 ```
 
-`XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x32`
+`XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x24`
 ```
 Screen 0: minimum 1 x 1, current 1920 x 966, maximum 8192 x 8192
    1920x966      60.00*+
