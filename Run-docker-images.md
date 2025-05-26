@@ -14,6 +14,38 @@ This `image` runs a `supervise` command running `ssh` (port `6666`), `vnc` (port
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
 
+Screen resolution
+```
+docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged
+```
+
+`XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x32`
+```
+Screen 0: minimum 1 x 1, current 1920 x 966, maximum 8192 x 8192
+   1920x966      60.00*+
+   2560x1600     59.99  
+   2560x1440     59.95  
+   1920x1440     60.00  
+   1856x1392     60.00  
+   1792x1344     60.00  
+   1920x1200     59.88  
+   1920x1080     59.96  
+   1600x1200     60.00  
+   1680x1050     59.95  
+   1400x1050     59.98  
+   1280x1024     60.02  
+   1440x900      59.89  
+   1280x960      60.00  
+   1360x768      60.02  
+   1280x800      59.81  
+   1152x864      75.00  
+   1280x768      59.87  
+   1280x720      59.86  
+   1024x768      60.00  
+   800x600       60.32  
+   640x480       59.94  
+```
+
 If you happen to be running the `image` above on a remote server, you may forward the port to access `ssh`, `vnc`, and `novnc`.  
 `putty` to the server forwarding the 3x ports
 
