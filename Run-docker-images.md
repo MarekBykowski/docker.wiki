@@ -46,6 +46,14 @@ Screen 0: minimum 1 x 1, current 1920 x 966, maximum 8192 x 8192
    640x480       59.94  
 ```
 
+Color Depth: [says X.Org](https://www.x.org/archive/current/doc/man/man1/Xvfb.1.xhtml).
+```
+  8-bit: The default depth, offering 256 colors. 
+  16-bit: Provides 65,536 colors, suitable for many applications. 
+  24-bit: Offers 16,777,216 colors, providing a more realistic color representation
+```
+
+
 If you happen to be running the `image` above on a remote server, you may forward the port to access `ssh`, `vnc`, and `novnc`.  
 `putty` to the server forwarding the 3x ports
 
