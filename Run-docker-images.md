@@ -10,7 +10,7 @@ Same but `do not` detach (prompt terminal is offered)
 docker run --rm -it -p 6666:22 --privileged <image>:<tag>
 ```
 
-### Specific
+### Specific with GUI
 
 #### Docker image with `ssh`, `vnc` and `novnc`
 
