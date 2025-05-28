@@ -19,7 +19,7 @@ I have images [Docker hub](https://hub.docker.com/repository/docker/marekbykowsk
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
 
-#### Screen resolution over GUI
+#### Screen resolution over `vnc` (or `novnc`)
 
 Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For better fit I typically run it with 1920x966x24
 ```
