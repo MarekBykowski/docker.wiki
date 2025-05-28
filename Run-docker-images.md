@@ -1,18 +1,18 @@
 ### General 
 
-* detach `-d` (no prompt offered) with terminal `-t` and keep alive `-i`, `-p` to `ssh` using `6666`
+Detach `-d` (no prompt offered) with terminal `-t` and keep alive `-i`, `-p` to `ssh` using `6666`
 ```
 docker run --rm -it -d -p 6666:22 --privileged <image>:<tag>
 ```
 
-* same but `do not` detach (prompt terminal is offered)
+Same but `do not` detach (prompt terminal is offered)
 ```
 docker run --rm -it -p 6666:22 --privileged <image>:<tag>
 ```
 
 ### Specific
 
-* I have images with `ssh` (port `6666`), `vnc` (port `6667`), `novnc` (port `6080`). They run [supervise](https://supervisord.org/). `ctrl+c` to exit from the image
+I have images [Docker hub](https://hub.docker.com/repository/docker/marekbykowski/ubuntu-vnc) with `ssh` (port `6666`), `vnc` (port `6667`), `novnc` (port `6080`). They run [supervise](https://supervisord.org/). `ctrl+c` to exit from the image
 ```
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
