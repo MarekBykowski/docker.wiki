@@ -12,7 +12,7 @@ docker run --rm -it -p 6666:22 --privileged <image>:<tag>
 
 ### Specific
 
-I have images [Docker hub](https://hub.docker.com/repository/docker/marekbykowski/ubuntu-vnc) with `ssh`, `vnc` and `novnc`. They run [supervise](https://supervisord.org/). Sample run with port `ssh`:`6660`, `6661`:`vnc`, `6662`:`novnc`. `ctrl+c` to exit from the image. 
+I have images [Docker hub](https://hub.docker.com/repository/docker/marekbykowski/ubuntu-vnc) with `ssh`, `vnc` and `novnc`. They run [supervise](https://supervisord.org/). Sample run with `ssh` port `6660`, `vnc` port `6661`, `novnc` port `6662`. `ctrl+c` to exit from the image. 
 ```
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
