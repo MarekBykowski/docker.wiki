@@ -60,6 +60,7 @@ Color Depth: [says X.Org](https://www.x.org/archive/current/doc/man/man1/Xvfb.1.
   24-bit: Offers 16,777,216 colors, providing a more realistic color representation
 ```
 
+#### Connect to `vnc` on a remote server
 
 If you happen to be running the `image` above on a remote server, you may forward the port to access `ssh`, `vnc`, and `novnc`.  
 `putty` to the server forwarding the 3x ports
