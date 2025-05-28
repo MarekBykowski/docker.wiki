@@ -1,3 +1,5 @@
+### General 
+
 * detach `-d` (no prompt offered) with terminal `-t` and keep alive `-i`, `-p` to `ssh` using `6666`
 ```
 docker run --rm -it -d -p 6666:22 --privileged <image>:<tag>
@@ -7,6 +9,8 @@ docker run --rm -it -d -p 6666:22 --privileged <image>:<tag>
 ```
 docker run --rm -it -p 6666:22 --privileged <image>:<tag>
 ```
+
+### Specific
 
 * I have images with `ssh` (port `6666`), `vnc` (port `6667`), `novnc` (port `6080`). They run [supervise](https://supervisord.org/). `ctrl+c` to exit from the image
 ```
