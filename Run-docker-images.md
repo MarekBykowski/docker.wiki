@@ -62,12 +62,11 @@ Color Depth: [says X.Org](https://www.x.org/archive/current/doc/man/man1/Xvfb.1.
 
 #### Connect to `vnc` on a remote server
 
-If you happen to be running the `image` above on a remote server, you may forward the port to access `ssh`, `vnc`, and `novnc`.  
-`putty` to the server forwarding the 3x ports
+If you happen to be running the `image` on a remote server, you may want to forward the ports to access `ssh`, `vnc`, and `novnc`.  
 
 ![image](https://github.com/user-attachments/assets/757715e7-c269-4677-8157-59cf652a66bc)
 
-Then can you then eg. access `novnc` from local OS (Windows typically if `putty`) with `http://localhost:6662/vnc.html`
+You can then access `novnc` from local OS (Windows typically for `putty`) with `http://localhost:6662/vnc.html`
 
 
 
