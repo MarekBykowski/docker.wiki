@@ -24,6 +24,8 @@ docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For better fit I typically run it with 1920x966x24
 ```
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 
 `XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x24`
