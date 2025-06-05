@@ -23,7 +23,7 @@ docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 
 Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For better fit I typically run it with 1920x966x24
 ```
-docker run --rm -p ssh_host_port:ssh_image_port -p -p vnc_host_port:vnc_image_port -p -p novnc_host_port:novnc_image_port -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm -p <ssh_host_port>:<ssh_image_port> -p <vnc_host_port>:<vnc_image_port> -p <novnc_host_port>:<novnc_image_port> -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 Eg.
 ```
