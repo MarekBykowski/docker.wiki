@@ -92,6 +92,12 @@ docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 --network networ
 
 ##### Use Docker compose
 
+First check if you have `Docker compose`
+```
+$ docker compose version
+Docker Compose version v2.35.1
+```
+
 ```
 cat << 'EOF' > compose.yml
 services:
