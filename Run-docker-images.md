@@ -25,21 +25,33 @@ Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For 
 ```
 docker run --rm -name <container_name> -p <ssh_host_port>:<ssh_image_port> -p <vnc_host_port>:<vnc_image_port> -p <novnc_host_port>:<novnc_image_port> -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
-Eg.
+
+Run image `marekbykowski/ubuntu-vnc:22.04-marek` in container `marek`
 ```
 docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
 ```
 
-Create network `network1` and connect the container `marek` to it
+Create network `network1` and connect container `marek` to it
 ```
 docker network create --driver=bridge network1
 docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --network network1 --hostname marek --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
 ```
+
+Run multiple images (`&` at the end)
 ```
 docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts & 
 docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-armds &
 docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-aem-a55 &
 ```
+
+Create network `network1` and connect multiple containers to it
+``` 
+docker network create --driver=bridge network1
+docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 --network network1 --hostname imx-yocto --privileged -e XRES=1920x966x24  marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts & 
+docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 --network network1 --hostname armds --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-armds &
+docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 --network network1 --hostname a55  --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-aem-a55 &
+```
+
 
 `XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x24`
 ```
