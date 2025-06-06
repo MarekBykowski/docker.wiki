@@ -15,7 +15,7 @@ Remove Docker image's tag without removing the the image
 docker rmi <image:tag>
 ```
 
-#### Remove Docker contianers
+### Remove Docker contianers
 
 Stop all the containers
 ```
