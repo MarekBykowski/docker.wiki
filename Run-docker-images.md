@@ -14,7 +14,7 @@ docker run --rm -it -p 6666:22 --privileged <image>:<tag>
 
 #### Docker image with `ssh`, `vnc` and `novnc`
 
-I have images [Docker hub](https://hub.docker.com/repository/docker/marekbykowski/ubuntu-vnc) with `ssh`, `vnc` and `novnc`. They run [supervise](https://supervisord.org/). Sample run with `ssh` port `6660`, `vnc` port `6661`, `novnc` port `6662`. `ctrl+c` to exit from the image. 
+I have images, [Docker hub](https://hub.docker.com/repository/docker/marekbykowski/ubuntu-vnc), with `ssh`, `vnc` and `novnc`. They run [supervise](https://supervisord.org/). They run respectively `ssh` port `6660`, `vnc` port `6661`, `novnc` port `6662`. `ctrl+c` to exit from the image. 
 ```
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
@@ -23,14 +23,14 @@ docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 
 Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For better fit I typically run it with 1920x966x24
 ```
-docker run --rm -p <ssh_host_port>:<ssh_image_port> -p <vnc_host_port>:<vnc_image_port> -p <novnc_host_port>:<novnc_image_port> -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm -name <container_name> -p <ssh_host_port>:<ssh_image_port> -p <vnc_host_port>:<vnc_image_port> -p <novnc_host_port>:<novnc_image_port> -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 Eg.
 ```
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
-docker run --rm -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
-docker run --rm -p 8660:22 -p 8661:5900 -p 8662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
-docker run --rm -p 9660:22 -p 9661:5900 -p 9662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
+docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 
 `XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x24`
