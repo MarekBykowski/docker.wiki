@@ -27,8 +27,13 @@ docker run --rm -name <container_name> -p <ssh_host_port>:<ssh_image_port> -p <v
 ```
 Eg.
 ```
-docker network create network1
-docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --network network1 --network-alias mb --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
+docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
+```
+
+Create Docker network `network1` and connect the continaer to it
+```
+docker network create --driver=bridge network1
+docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --network network1 --hostname marek --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
 ```
 ```
 docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts & 
