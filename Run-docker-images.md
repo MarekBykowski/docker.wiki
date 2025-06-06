@@ -30,9 +30,9 @@ Eg.
 docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 -e XRES=1920x966x24 --privileged  marekbykowski/ubuntu-vnc:22.04-marek
 ```
 ```
-docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts 
-docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-armds
-docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-aem-a55
+docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts & 
+docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-armds &
+docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 -e XRES=1920x966x24 --privileged marekbykowski/ubuntu-vnc:22.04-aem-a55 &
 ```
 
 `XRES` is defined with `width`, `height`, and `depth`. I typically go with `1920x966x24`
