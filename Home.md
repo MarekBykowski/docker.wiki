@@ -1,3 +1,5 @@
 Welcome to the docker wiki!
 
-https://docs.docker.com/reference/cli/docker/
+Refeences:
+https://docs.docker.com/reference/cli/docker/  
+https://dev.to/waji97/docker-image-management-3558  
