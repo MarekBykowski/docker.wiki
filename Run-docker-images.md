@@ -30,7 +30,7 @@ Eg.
 docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
 ```
 
-Create Docker network `network1` and connect the continaer to it
+Create network `network1` and connect the container `marek` to it
 ```
 docker network create --driver=bridge network1
 docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --network network1 --hostname marek --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
