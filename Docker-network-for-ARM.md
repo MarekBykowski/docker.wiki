@@ -3,14 +3,15 @@ graph TD;
     A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|creates|D{{container:armds}};
     B[image:marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->|creates|E{{container:imx-yocto}};
     C[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|creates|F{{container:a55}};
+    D-->|uses|G[network:network1]
+    E-->|uses|G
+    F-->|uses|G
     subgraph one
     D
     E
     F
+    G
     end
-    D-->|uses|G[network:network1]
-    E-->|uses|G
-    F-->|uses|G
 ```
 
 
