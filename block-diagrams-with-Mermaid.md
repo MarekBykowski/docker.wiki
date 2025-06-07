@@ -24,6 +24,6 @@ The arrows represent the relationships between the containers, network, and Dock
 graph TD;
     A-->B;
     A<-->|hello|C[Got hello from A];
-    B-->D{Me haven't got hello :(};
+    B-->D{I haven't got hello A};
     C-->D;
 ```
