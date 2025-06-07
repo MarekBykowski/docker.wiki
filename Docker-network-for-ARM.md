@@ -1,4 +1,7 @@
 ```mermaid
+---
+title: HOST
+---
 graph TD;
     A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|creates|D{{container:armds}};
     B[image:marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->|creates|E{{container:imx-yocto}};
@@ -6,12 +9,12 @@ graph TD;
     D<-->|uses|G[network:network1]
     E<-->|uses|G
     F<-->|uses|G
-    subgraph one[Host]
+    subgraph one[Static]
       A
       B
       C
     end
-    subgraph two
+    subgraph two[Alive]
       D
       E
       F
