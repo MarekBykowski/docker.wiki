@@ -92,10 +92,10 @@ EOF
 Build it all up
 
 ```
-docker compose up -f 
+docker compose -f ./compose.yml up 
 ```
 
-Tear it all down
+Tear it all down. On a terminal scheduled compose you can simply `Ctrl+C`
 ```
-docker compose down
+docker compose -f compose.yml down
 ```
