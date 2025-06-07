@@ -9,7 +9,12 @@ graph TD;
     D<-->|uses|G[network:network1]
     E<-->|uses|G
     F<-->|uses|G
-    subgraph one
+   subgraph static
+      A
+      B
+      C
+    end
+    subgraph alive
       D
       E
       F
