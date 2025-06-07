@@ -15,3 +15,12 @@ D is the Docker host.
 E is another container (web-app-2).  
 F is a Docker image.  
 The arrows represent the relationships between the containers, network, and Docker host.  
+
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
