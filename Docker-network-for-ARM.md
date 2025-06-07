@@ -7,15 +7,15 @@ graph TD;
     E<-->|uses|G
     F<-->|uses|G
     subgraph one[Host]
-    A
-    B
-    C
+      A
+      B
+      C
     end
     subgraph two
-    D
-    E
-    F
-    G
+      D
+      E
+      F
+      G
     end
 ```
 
