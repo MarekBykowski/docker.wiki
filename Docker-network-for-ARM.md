@@ -10,12 +10,12 @@ graph TD;
     A
     B
     C
+    end
     subgraph two
     D
     E
     F
     G
-    end
     end
 ```
 
