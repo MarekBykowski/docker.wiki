@@ -97,5 +97,5 @@ docker compose -f ./compose.yml up
 
 Tear it all down. On a terminal scheduled compose you can simply `Ctrl+C`. Elsewhere
 ```
-docker compose -f compose.yml down
+docker compose -f ./compose.yml down
 ```
