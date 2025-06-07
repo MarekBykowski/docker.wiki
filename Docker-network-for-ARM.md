@@ -95,7 +95,7 @@ Build it all up
 docker compose up
 ```
 
-Tear it all up
+Tear it all down
 ```
 docker compose down
 ```
