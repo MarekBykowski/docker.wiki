@@ -6,7 +6,8 @@ graph TD;
     D-->|uses|G[network:network1]
     E-->|uses|G
     F-->|uses|G
-    subgraph one
+    H[Host]-->|manages|one
+    subgraph one[container network]
     D
     E
     F
