@@ -1,6 +1,6 @@
 ```mermaid
 graph TD;
-    A[marekbykowski/ubuntu-vnc:22.04-armds]-->B[web-network];
+    A[web-app-1]-->B[web-network];
     C[db-app-1]-->B;
     D[docker-host]-->B;
     E[web-app-2]-->B;
