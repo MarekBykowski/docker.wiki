@@ -44,6 +44,8 @@ $ docker compose version
 Docker Compose version v2.35.1
 ```
 
+Then create a file
+
 ```
 cat << 'EOF' > compose.yml
 services:
