@@ -1,8 +1,8 @@
 ```mermaid
 graph TD;
-    A[marekbykowski/ubuntu-vnc:22.04-armds]-->D[armds];
-    B[marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->E[imx-yocto];
-    C[marekbykowski/ubuntu-vnc:22.04-aem-a55]-->F[a55];
+    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->D[container:armds];
+    B[image:marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->E[container:imx-yocto];
+    C[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->F[container:a55];
     D-->G[network1]
     E-->G
     F-->G
