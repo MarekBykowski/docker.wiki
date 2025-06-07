@@ -1,3 +1,6 @@
+
+Mermaid
+
 ```mermaid
 graph TD;
     A[web-app-1]-->B[web-network];
