@@ -23,7 +23,7 @@ The arrows represent the relationships between the containers, network, and Dock
 ```mermaid
 graph TD;
     A-->B;
-    A-->C;
-    B-->D;
+    A<-->|hello|C[Got hello from A];
+    B-->D{Me haven't got hello :(};
     C-->D;
 ```
