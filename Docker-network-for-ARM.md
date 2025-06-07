@@ -9,7 +9,7 @@ graph TD;
     D<-->|uses|G[network:network1]
     E<-->|uses|G
     F<-->|uses|G
-    subgraph two
+    subgraph
       D
       E
       F
