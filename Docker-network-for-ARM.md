@@ -3,8 +3,7 @@ graph TD;
     A[marekbykowski/ubuntu-vnc:22.04-armds]-->D[armds];
     B[marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->E[imx-yocto];
     C[marekbykowski/ubuntu-vnc:22.04-aem-a55]-->F[a55];
-    E[web-app-2]-->B;
-    F[docker-image]-->A;
+    D-->G[network1]
 ```
 
 
