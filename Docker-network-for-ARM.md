@@ -92,7 +92,7 @@ EOF
 Build it all up
 
 ```
-docker compose up
+docker compose up -f 
 ```
 
 Tear it all down
