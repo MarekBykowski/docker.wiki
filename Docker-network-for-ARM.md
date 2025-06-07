@@ -4,6 +4,8 @@ graph TD;
     B[marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->E[imx-yocto];
     C[marekbykowski/ubuntu-vnc:22.04-aem-a55]-->F[a55];
     D-->G[network1]
+    E-->G
+    F-->G
 ```
 
 
