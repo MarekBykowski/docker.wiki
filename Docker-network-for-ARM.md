@@ -3,7 +3,7 @@ We have built the ARM development system using the Docker containerization. We h
 The SW stack for the `a55` and `imx` is built using Yocto so that the sizes of images containing it are rather large. I noted the sizes of the images below. 
 
 - `armds` image contains `armds`. We connect it using `IRIS` to the container running `a55`. Its size is ~10GB
-- `a55` image is fully fledged that is contains `fvp-aem Cortex-A55` simulator + SW stack Yocto built so that it is ready to use. Its ~55GB
+- `a55` image is fully fledged system with the `fvp-aem Cortex-A55` simulator + SW stack Yocto built. It is ~55GB
 - `imx` includes SW stack Yocto built for NXP imx93 but no simulator in it. The only simulator available is AVH that has limitations. However we have validated the SW against AVH. It is size is ~81GB
  
 ### Eco-system with `armds` and `a55`
