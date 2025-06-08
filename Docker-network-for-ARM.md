@@ -42,13 +42,12 @@ graph TD;
 subgraph static
       A
       B
-      C
     end
     subgraph alive
+      C
       D
       E
       F
-      G
     end
 ```
 
