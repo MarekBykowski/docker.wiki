@@ -1,6 +1,6 @@
-We have built the ARM development system using the Docker containerization. We have in total 3x containers communicating over dedicated network. All the 3x images run Ubuntu 22.04 LTS. The eco-system composed from a combination of images can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though.
+We have built the ARM development system using the Docker containerization. We have in total 3x containers. We can compose any eco-system based on it, that is container 1st and 2nd or 1s and 3rd or all the containers. These containers would communicate over a dedicated network. Each image runs Ubuntu 22.04 LTS. The eco-system can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though.
 
-The SW stack for the targets are built using Yocto, Yocto typically is large as it builds all the BSP components from scrtach so that the sizes of images may matter, that is why we note them as well.
+The SW stack for the `a55` and `imx` is built using Yocto so that the sizes of images containing it are rather large. I noted the sizes of the images below. 
 
 - `armds` image contains `armds`. We connect it using `IRIS` to the container running `a55`. Its size is ~10GB
 - `a55` image is fully fledged that is contains `fvp-aem Cortex-A55` simulator + SW stack Yocto built so that it is ready to use. Its ~55GB
