@@ -1,12 +1,11 @@
-We have created two favors of ARM development eco-system. The differentiation arise from the fact that `imx93` artifacts Yocto built is ~81GB- it may be too much for a quick take and run. `A55` in contrast is ~54GB.
+We have built the ARM development system using the Docker containerization. We have in total 3x containers communicating over dedicated network. They can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though.
 
-- `armds - a55`
-  - includes `armds` + `fvp-aem Cortex-A55`. `fvp-aem Cortex-A55` is Yocto built
-  - is `armds` is ~10GB + `a55` is ~55G
-- `armds - a55 - imx`:
-  - includes `armds` + `fvp-aem Cortex-A55` + `imx93`. `fvp-aem Cortex-A55` and `imx93` is Yocto built
-  - is ~80GB
+The SW stack for the targets are built using Yocto, Yocto typically is large as it builds all the BSP components from scrtach so that the sizes of images may matter, that is why we note them as well.
 
+- `armds` image contains armds. Its size is ~10GB
+- `a55` image contains `fvp-aem Cortex-A55` simulator + SW stack Yocto built. So that it is ready to run. Its ~55GB
+- `imx` includes SW stack Yocto built for NXP imx93 but no simulator in it for not being available. But we have validated the SW against AVH. It is size is ~81GB
+ 
 ### `armds - a55`
 
 ```mermaid
