@@ -1,5 +1,4 @@
-We have created two favors of ARM eco-system Docker based for the reason the system with `imx` is large and may not be a fit for everybody.
-
+We have created two favors of ARM eco-system Docker based. The reason for it is `imx93` artifacts takes ~81GB. `armds` and `a55` takes another ~10GB- it may be too much for a quick take-run.
 - `armds - a55`
   - includes `armds` + `fvp-aem Cortex-A55`. `fvp-aem Cortex-A55` is Yocto built
   - is ~10GB
@@ -29,9 +28,9 @@ subgraph static
     end
 ```
 
-### `armds - a55 - imx-builds`
+### `armds - a55 - imx`
 
-`imx93` artifacts takes ~81GB. `armds` and `a55` takes another ~10GB- it may be too much for a quickly take-digest. Additionally imx artifacts can be built from known state- it takes time and disk that disk space.
+
 
 ```mermaid
 ---
