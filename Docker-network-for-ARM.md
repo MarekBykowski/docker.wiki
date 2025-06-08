@@ -1,7 +1,8 @@
 We have created two favors of ARM eco-system Docker based for the reason the system with `imx-builds` is large and may not be a fit for everybody.
 
-- `armds - a55` is ~10GB
+- `armds - a55`
   - includes armds + fvp Cortex-A55
+  - is ~10GB
 - `armds - a55 - imx-builds`:
   - includes armds + fvp Cortex-A55 + imx93.
   - takes ~80GB
