@@ -78,12 +78,12 @@ curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/c
 docker compose -f compose-armds-a55.yml up
 ```
 
-Once done tear down the system
+Once done tear the system down
 ```
 docker compose -f compose-armds-a55.yml down
 ```
 
-You may also need to prune the left-over if never going to use it again or want to start from pristine
+If you really want to remove everything or run from pristine prune it all (eg. containers, images, networks and caches)
 ```
 docker system prune --all
 ```
