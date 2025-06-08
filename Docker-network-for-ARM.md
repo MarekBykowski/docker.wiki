@@ -55,7 +55,7 @@ subgraph static
 
 
 
-### Connect all the containers to the network so that they can talk to each other
+### Create container eco system
 
 #### ~`bash` way~
 
