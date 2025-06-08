@@ -1,4 +1,4 @@
-We have two favors of Docker eco-system:  
+We have two favors of ARM eco-system Docker based:  
 - `armds - a55 - imx-builds` is ~80GB
 - `armds - a55` is ~10GB
 
