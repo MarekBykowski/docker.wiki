@@ -70,12 +70,20 @@ Tear it all down. On a terminal scheduled `Docker compose` you can simply `Ctrl+
 docker compose -f <compose file> down
 ```
 
-Example with a one-liner for having the system with `armds` + `a55`
+### Build a system `armds` + `a55` from zero
+
+You just need to run two commands
 ```
 curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55.yml
 docker compose -f compose-armds-a55.yml up
 ```
-Once done run
+
+Once done tear down the system
 ```
 docker compose -f compose-armds-a55.yml down
+```
+
+You may also need to prune the left-over if never going to use it again or want to start from pristine
+```
+docker system prune --all
 ```
