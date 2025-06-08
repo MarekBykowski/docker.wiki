@@ -75,7 +75,7 @@ $ docker compose version
 Docker Compose version v2.35.1
 ```
 
-Create a file `compose-imx.yml` with `imx-build`
+Create a file `compose-imx.yml` for `armds` - `a55` - `imx-builds`
 
 ```
 cat << 'EOF' > compose-imx.yml
