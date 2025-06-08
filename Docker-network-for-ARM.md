@@ -37,8 +37,8 @@ title: HOST
 graph TD;
     A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|created from|C{{container:armds}};
     B[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|created from|D{{container:a55}};
-    E<-->|uses|G[network:network1]
-    F<-->|uses|G
+    C<-->|uses|E[network:network1]
+    D<-->|uses|E
 subgraph static
       A
       B
