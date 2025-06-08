@@ -13,8 +13,8 @@ The SW stack for the targets are built using Yocto, Yocto typically is large as 
 title: HOST
 ---
 graph TD;
-    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|created from|C{{container:armds}};
-    B[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|created from|D{{container:a55}};
+    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|creates|C{{container:armds}};
+    B[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|creates|D{{container:a55}};
     C<-->|uses|E[network:network1]
     D<-->|uses|E
 subgraph static
@@ -25,34 +25,6 @@ subgraph static
       C
       D
       E
-    end
-```
-
-### `armds - a55 - imx`
-
-
-
-```mermaid
----
-title: HOST
----
-graph TD;
-    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|created from|D{{container:armds}};
-    B[image:marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts]-->|created from|E{{container:imx-yocto}};
-    C[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|created from|F{{container:a55}};
-    D<-->|uses|G[network:network1]
-    E<-->|uses|G
-    F<-->|uses|G
-   subgraph static
-      A
-      B
-      C
-    end
-    subgraph alive
-      D
-      E
-      F
-      G
     end
 ```
 
