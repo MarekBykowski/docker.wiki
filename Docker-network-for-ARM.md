@@ -1,4 +1,4 @@
-We have created two favors of ARM development eco-system. The differentiation arise from the fact that `imx93` artifacts Yocto based is is ~81GB- it may be too much for a quick take and run. `A55` in contrast is ~10GB.
+We have created two favors of ARM development eco-system. The differentiation arise from the fact that `imx93` artifacts Yocto built is ~81GB- it may be too much for a quick take and run. `A55` in contrast is ~10GB.
 
 - `armds - a55`
   - includes `armds` + `fvp-aem Cortex-A55`. `fvp-aem Cortex-A55` is Yocto built
