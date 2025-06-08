@@ -32,9 +32,9 @@ subgraph static
 
 ### Create container eco system
 
-#### ~`bash` way~
+#### `bash` way
 
-Forget of it!!!
+Please **forget of it** and move onto the `compose` below. Left is for the archive purpose.
 
 Create network `network1` and connect multiple containers to it
 ``` 
