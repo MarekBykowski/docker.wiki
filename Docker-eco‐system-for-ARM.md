@@ -34,7 +34,7 @@ subgraph static
 
 ### `bash` way
 
-Please **forget of it** and move onto the `Docker compose` below. Left is for the archive purpose.
+Please **forget of it** and move onto the [Docker compose] below. Left is for the archive purpose.
 
 Create network `network1` and connect multiple containers to it
 ``` 
