@@ -28,7 +28,7 @@ graph TD;
     end
 ```
 
-### Without imx artifacts 
+### Without imx artifacts (less ~81GB)
 
 ```mermaid
 ---
