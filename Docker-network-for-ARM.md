@@ -6,7 +6,7 @@ The SW stack for the `a55` and `imx` is built using Yocto so that the sizes of i
 - `a55` image is fully fledged system with the `fvp-aem Cortex-A55` simulator + SW stack Yocto built. It is ~55GB
 - `imx` includes SW stack Yocto built for NXP imx93 but no simulator in it. The only simulator available is AVH that has limitations. However we have validated the SW against AVH. It is size is ~81GB
  
-### Eco-system with `armds` and `a55`
+## Eco-system with `armds` and `a55`
 
 The containers talk to each other over a dedicated network `network1` so that you can do `ssh` or `vnc` to each other. For development we run `armds` debugger on the `armds` container and connect over `IRIS` to `FVP AEM Cortex-A55` on the container `a55`. The SW stack aka the BSP components for A55 is built using Yocto. The SW runs on the `FVP AEM Cortex-A55` simulator available free of charge from ARM.
 
@@ -30,11 +30,11 @@ subgraph static
     end
 ```
 
-### Create container eco system
+## Create container eco system
 
-#### `bash` way
+### `bash` way
 
-Please **forget of it** and move onto the `compose` below. Left is for the archive purpose.
+Please **forget of it** and move onto the `Docker compose` below. Left is for the archive purpose.
 
 Create network `network1` and connect multiple containers to it
 ``` 
@@ -44,7 +44,7 @@ docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 --network netw
 docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 --network network1 --hostname a55  --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-aem-a55 &
 ```
 
-#### Docker compose
+### Docker compose
 
 First check if you have `Docker compose`
 ```
