@@ -47,7 +47,6 @@ subgraph static
       C
       D
       E
-      F
     end
 ```
 
