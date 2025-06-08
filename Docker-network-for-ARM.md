@@ -1,4 +1,4 @@
-We have created two favors of ARM eco-system Docker based for the reason the system with `imx-builds` is large and may not be a fit for everybody.
+We have created two favors of ARM eco-system Docker based for the reason the system with `imx` is large and may not be a fit for everybody.
 
 - `armds - a55`
   - includes `armds` + `fvp-aem Cortex-A55`. `fvp-aem Cortex-A55` is Yocto built
