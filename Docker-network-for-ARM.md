@@ -1,7 +1,28 @@
-We have two favors one with and the other without `imx-built`.  
+We have two favors of Docker eco-system:  
 - `armds - a55 - imx-builds` is ~80GB
 - `armds - a55` is ~10GB
 
+### `armds - a55`
+
+```mermaid
+---
+title: HOST
+---
+graph TD;
+    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|created from|C{{container:armds}};
+    B[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|created from|D{{container:a55}};
+    C<-->|uses|E[network:network1]
+    D<-->|uses|E
+subgraph static
+      A
+      B
+    end
+    subgraph alive
+      C
+      D
+      E
+    end
+```
 
 ### `armds - a55 - imx-builds`
 
@@ -28,28 +49,6 @@ graph TD;
       E
       F
       G
-    end
-```
-
-### `armds - a55`
-
-```mermaid
----
-title: HOST
----
-graph TD;
-    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|created from|C{{container:armds}};
-    B[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|created from|D{{container:a55}};
-    C<-->|uses|E[network:network1]
-    D<-->|uses|E
-subgraph static
-      A
-      B
-    end
-    subgraph alive
-      C
-      D
-      E
     end
 ```
 
