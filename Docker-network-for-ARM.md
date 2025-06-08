@@ -120,7 +120,7 @@ networks:
 EOF
 ```
 
-Then create a file `compose-a55.yml` creating a network without `imx-build`
+#### `compose-a55.yml` for `armds` - `a55`
 ```
 cat << 'EOF' > compose-a55.yml
 services:                                                                       
