@@ -54,9 +54,9 @@ Docker Compose version v2.35.1
 
 Download `Docker compose` files from `gihub`
 ```
-curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-a55.yml
-curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-a55-imx.yml
-curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-imx.yml
+curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55.yml
+curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55-imx.yml
+curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-imx.yml
 ```
 
 Build it all up
