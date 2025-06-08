@@ -1,4 +1,4 @@
-We have built the ARM development system using the Docker containerization. We have in total 3x containers. We can compose any eco-system based on it, that is a system comprising a container 1st and 2nd or 1st and 3rd or having all the 3x containers. Within the system the containers communicate over a dedicated network. The eco-system can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though. Each image runs `Ubuntu 22.04 LTS`. 
+We have built the ARM development system using the Docker containerization. We have in total 3x containers. We can compose any eco-system based on it, that is a system comprising a container 1st and 2nd or 1st and 3rd or all of the 3x. Within the system the containers communicate over a dedicated network. The eco-system can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though. Each image runs `Ubuntu 22.04 LTS`. 
 
 The SW stack for the `a55` and `imx` is built using Yocto so that the sizes of images containing it are rather large. I noted the sizes of the images below. 
 
