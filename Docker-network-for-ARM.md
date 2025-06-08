@@ -3,7 +3,7 @@ We have two favors one with and the other without `imx-built`.
 - `armds` - `a55` is ~10GB
 
 
-### With imx artifacts
+### `armds` - `a55` - `imx-builds`
 
 `imx93` artifacts takes ~81GB. `armds` and `a55` takes another ~10GB- it may be too much for a quickly take-digest. Additionally imx artifacts can be built from known state- it takes time and disk that disk space.
 
@@ -31,7 +31,7 @@ graph TD;
     end
 ```
 
-### Without imx artifacts (less ~81GB)
+### `armds` - `a55`
 
 ```mermaid
 ---
