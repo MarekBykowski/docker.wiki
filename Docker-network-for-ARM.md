@@ -1,4 +1,7 @@
-We have two favors wanted one but for the size split it to two
+We have two favors one with and the other without `imx-built`.  
+- `armds` - `a55` - `imx-builds` is ~80GB
+- `armds` - `a55` is ~10GB
+
 
 ### With imx artifacts
 
