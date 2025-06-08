@@ -64,7 +64,7 @@ docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 --network netw
 docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 --network network1 --hostname a55  --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-aem-a55 &
 ```
 
-##### Use Docker compose
+#### Docker compose
 
 First check if you have `Docker compose`
 ```
