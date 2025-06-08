@@ -1,9 +1,9 @@
 We have two favors one with and the other without `imx-built`.  
-- `armds` - `a55` - `imx-builds` is ~80GB
-- `armds` - `a55` is ~10GB
+- `armds - a55 - imx-builds` is ~80GB
+- `armds - a55` is ~10GB
 
 
-### `armds` - `a55` - `imx-builds`
+### `armds - a55 - imx-builds`
 
 `imx93` artifacts takes ~81GB. `armds` and `a55` takes another ~10GB- it may be too much for a quickly take-digest. Additionally imx artifacts can be built from known state- it takes time and disk that disk space.
 
@@ -31,7 +31,7 @@ graph TD;
     end
 ```
 
-### `armds` - `a55`
+### `armds - a55`
 
 ```mermaid
 ---
@@ -53,11 +53,11 @@ subgraph static
     end
 ```
 
-
-
 ### Create container eco system
 
 #### ~`bash` way~
+
+Forget of it!!!
 
 Create network `network1` and connect multiple containers to it
 ``` 
@@ -75,7 +75,7 @@ $ docker compose version
 Docker Compose version v2.35.1
 ```
 
-#### `Compose-imx.yml` for `armds` - `a55` - `imx-builds`
+#### `Compose-imx.yml` for `armds - a55 - imx-builds`
 
 ```
 cat << 'EOF' > compose-imx.yml
@@ -120,7 +120,7 @@ networks:
 EOF
 ```
 
-#### `compose-a55.yml` for `armds` - `a55`
+#### `compose-a55.yml` for `armds - a55`
 ```
 cat << 'EOF' > compose-a55.yml
 services:                                                                       
