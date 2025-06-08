@@ -65,7 +65,7 @@ Build it all up
 docker compose -f <compose file> up 
 ```
 
-Tear it all down. On a terminal scheduled compose you can simply `Ctrl+C`. Elsewhere
+Tear it all down. On a terminal scheduled `Docker compose` you can simply `Ctrl+C`. Elsewhere
 ```
 docker compose -f <compose file> down
 ```
