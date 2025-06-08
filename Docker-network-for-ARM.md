@@ -72,10 +72,10 @@ $ docker compose version
 Docker Compose version v2.35.1
 ```
 
-Then create a file
+Then create a file `compose-imx.yml`
 
 ```
-cat << 'EOF' > compose.yml
+cat << 'EOF' > compose-imx.yml
 services:
   imx-yocto:
     image: marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts
@@ -115,6 +115,37 @@ networks:
   network1:
     driver: bridge
 EOF
+```
+```
+cat << 'EOF' > compose-a55.yml
+services:                                                                       
+  armds:                                                                        
+    image: marekbykowski/ubuntu-vnc:22.04-armds                                 
+    ports:                                                                      
+      - '8660:22'                                                               
+      - '8661:5900'                                                             
+      - '8662:6080'                                                             
+    hostname: armds                                                             
+    networks:                                                                   
+      - network1                                                                
+    #stdin_open: true # docker run -i                                           
+    #tty: true        # docker run -t                                           
+  a55:                                                                          
+    image: marekbykowski/ubuntu-vnc:22.04-aem-a55                               
+    ports:                                                                      
+      - '9660:22'                                                               
+      - '9661:5900'                                                             
+      - '9662:6080'                                                             
+      - '7101:7101'                                                             
+    hostname: a55                                                               
+    networks:                                                                   
+      - network1                                                                
+    #stdin_open: true # docker run -i                                           
+    #tty: true        # docker run -t                                           
+                                                                                
+networks:                                                                       
+  network1:                                                                     
+    driver: bridge    
 ```
 
 Build it all up
