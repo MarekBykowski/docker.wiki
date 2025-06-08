@@ -2,7 +2,7 @@ We have two favors wanted one but for the size split it to two
 
 ### With imx artifacts
 
-`imx93` artifacts takes ~81GB plus ~10GB from armds and a55 may be too much to quickly take-digest.
+`imx93` artifacts takes ~81GB plus ~10GB from `armds` and `a55` may be too much to quickly take-digest. Additionally imx artifacts can be built from known state.
 
 ```mermaid
 ---
