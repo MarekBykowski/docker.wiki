@@ -52,9 +52,9 @@ subgraph static
 
 
 
-#### Connect all the containers to the network so that they can talk to each other
+### Connect all the containers to the network so that they can talk to each other
 
-##### `bash` way
+#### ~`bash` way~
 
 Create network `network1` and connect multiple containers to it
 ``` 
