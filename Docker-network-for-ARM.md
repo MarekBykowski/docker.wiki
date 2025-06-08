@@ -62,10 +62,10 @@ curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-imx.yml
 Build it all up
 
 ```
-docker compose -f ./compose.yml up 
+docker compose -f <compose file> up 
 ```
 
 Tear it all down. On a terminal scheduled compose you can simply `Ctrl+C`. Elsewhere
 ```
-docker compose -f ./compose.yml down
+docker compose -f <compose file> down
 ```
