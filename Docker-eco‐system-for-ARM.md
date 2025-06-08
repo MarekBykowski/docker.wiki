@@ -69,3 +69,13 @@ Tear it all down. On a terminal scheduled compose you can simply `Ctrl+C`. Elsew
 ```
 docker compose -f <compose file> down
 ```
+
+Example with a one-liner for having the system with `armds` + `a55`
+```
+curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55.yml
+docker compose -f compose-armds-a55.yml up
+```
+Once done run
+```
+docker compose -f compose-armds-a55.yml down
+```
