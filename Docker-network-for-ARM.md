@@ -1,4 +1,4 @@
-We have built the ARM development system using the Docker containerization. We have in total 3x containers communicating over dedicated network. They can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though.
+We have built the ARM development system using the Docker containerization. We have in total 3x containers communicating over dedicated network. All the 3x images run Ubuntu 22.04 LTS. The eco-system composed from a combination of images can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though.
 
 The SW stack for the targets are built using Yocto, Yocto typically is large as it builds all the BSP components from scrtach so that the sizes of images may matter, that is why we note them as well.
 
