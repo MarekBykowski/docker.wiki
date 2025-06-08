@@ -52,82 +52,11 @@ $ docker compose version
 Docker Compose version v2.35.1
 ```
 
-#### `Compose-imx.yml` for `armds - a55 - imx-builds`
-
+Download `Docker compose` files from `gihub`
 ```
-cat << 'EOF' > compose-imx.yml
-services:
-  imx-yocto:
-    image: marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts
-    ports:
-      - '7660:22'
-      - '7661:5900'
-      - '7662:6080'
-    hostname: imx-yocto
-    networks:
-      - network1
-    #stdin_open: true # docker run -i
-    #tty: true        # docker run -t
-  armds:
-    image: marekbykowski/ubuntu-vnc:22.04-armds
-    ports:
-      - '8660:22'
-      - '8661:5900'
-      - '8662:6080'
-    hostname: armds
-    networks:
-      - network1
-    #stdin_open: true # docker run -i
-    #tty: true        # docker run -t
-  a55:
-    image: marekbykowski/ubuntu-vnc:22.04-aem-a55
-    ports:
-      - '9660:22'
-      - '9661:5900'
-      - '9662:6080'
-    hostname: a55
-    networks:
-      - network1
-    #stdin_open: true # docker run -i
-    #tty: true        # docker run -t
-
-networks:
-  network1:
-    driver: bridge
-EOF
-```
-
-#### `compose-a55.yml` for `armds - a55`
-```
-cat << 'EOF' > compose-a55.yml
-services:                                                                       
-  armds:                                                                        
-    image: marekbykowski/ubuntu-vnc:22.04-armds                                 
-    ports:                                                                      
-      - '8660:22'                                                               
-      - '8661:5900'                                                             
-      - '8662:6080'                                                             
-    hostname: armds                                                             
-    networks:                                                                   
-      - network1                                                                
-    #stdin_open: true # docker run -i                                           
-    #tty: true        # docker run -t                                           
-  a55:                                                                          
-    image: marekbykowski/ubuntu-vnc:22.04-aem-a55                               
-    ports:                                                                      
-      - '9660:22'                                                               
-      - '9661:5900'                                                             
-      - '9662:6080'                                                             
-      - '7101:7101'                                                             
-    hostname: a55                                                               
-    networks:                                                                   
-      - network1                                                                
-    #stdin_open: true # docker run -i                                           
-    #tty: true        # docker run -t                                           
-                                                                                
-networks:                                                                       
-  network1:                                                                     
-    driver: bridge    
+curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-a55.yml
+curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-a55-imx.yml
+curl -LO https://github.com/MarekBykowski/docker/blob/arm/compose-armds-imx.yml
 ```
 
 Build it all up
