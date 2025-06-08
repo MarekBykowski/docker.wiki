@@ -72,7 +72,7 @@ $ docker compose version
 Docker Compose version v2.35.1
 ```
 
-Then create a file `compose-imx.yml`
+Create a file `compose-imx.yml` with `imx-build`
 
 ```
 cat << 'EOF' > compose-imx.yml
