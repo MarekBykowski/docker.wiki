@@ -116,6 +116,8 @@ networks:
     driver: bridge
 EOF
 ```
+
+Then create a file `compose-a55.yml` creating a network without `imx-build`
 ```
 cat << 'EOF' > compose-a55.yml
 services:                                                                       
