@@ -6,7 +6,7 @@ The SW stack for the `a55` and `imx` is built using Yocto so that the sizes of i
 - `a55` image is fully fledged that is contains `fvp-aem Cortex-A55` simulator + SW stack Yocto built so that it is ready to use. Its ~55GB
 - `imx` includes SW stack Yocto built for NXP imx93 but no simulator in it. The only simulator available is AVH that has limitations. However we have validated the SW against AVH. It is size is ~81GB
  
-### `armds - a55`
+### Eco-system including `armds` and `a55`
 
 ```mermaid
 ---
