@@ -7,6 +7,7 @@ Multi-container application https://docs.docker.com/get-started/docker-concepts/
 Docker compose:
 - https://docs.docker.com/compose
 - https://docs.docker.com/reference/compose-file/
+- env https://docs.docker.com/compose/how-tos/environment-variables/envvars-precedence/
 - ...
 - https://docs.docker.com/reference/compose-file/services/
 - https://spacelift.io/blog/docker-compose  
