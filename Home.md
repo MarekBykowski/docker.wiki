@@ -5,6 +5,8 @@ https://docs.docker.com/reference/cli/docker/
 https://dev.to/waji97/docker-image-management-3558  
 Multi-container application https://docs.docker.com/get-started/docker-concepts/running-containers/multi-container-applications/  
 Docker compose:
-- https://spacelift.io/blog/docker-compose  
 - https://docs.docker.com/compose
+- https://docs.docker.com/reference/compose-file/
+- ...
 - https://docs.docker.com/reference/compose-file/services/
+- https://spacelift.io/blog/docker-compose  
