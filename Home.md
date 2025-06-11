@@ -7,3 +7,4 @@ Multi-container application https://docs.docker.com/get-started/docker-concepts/
 Docker compose:
 - https://spacelift.io/blog/docker-compose  
 - https://docs.docker.com/compose
+- https://docs.docker.com/reference/compose-file/services/
