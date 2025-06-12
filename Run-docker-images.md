@@ -1,6 +1,3 @@
-[[Docker network for ARM]]
-
-
 ### Generic
 
 Detach `-d` (no prompt offered) with terminal `-t` and keep alive `-i`, `-p` to `ssh` using `6666`
