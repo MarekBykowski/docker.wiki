@@ -19,7 +19,7 @@ I have images, [Docker hub](https://hub.docker.com/repository/docker/marekbykows
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
 
-If you want to debug go with change to `nodaemon = false` in  `etc/supervisord.conf` and run `bash` in a terminal
+If anything goes wrong and you want to debug change to `nodaemon = false` in  `etc/supervisord.conf` and run `bash` in the image
 
 ```
 docker run --rm -it --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag> /bin/bash
