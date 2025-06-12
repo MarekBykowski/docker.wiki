@@ -23,9 +23,8 @@ If anything goes wrong and you want to debug change to `nodaemon = false` in  `e
 
 ```
 docker run --rm -it --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag> /bin/bash
+root@0d37b0b67d02:/#
 ```
-
-It will offer the prompt
 
 #### Screen resolution over `vnc` (or `novnc`)
 
