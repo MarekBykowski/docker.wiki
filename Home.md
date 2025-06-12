@@ -1,7 +1,12 @@
 Welcome to the docker wiki!
 
 #### References
-https://docs.docker.com/reference/cli/docker/  
+Docker cli 
+- https://docs.docker.com/reference/cli/docker/  
+
+Dockerfile reference
+- https://docs.docker.com/reference/dockerfile/
+
 https://dev.to/waji97/docker-image-management-3558  
 Multi-container application https://docs.docker.com/get-started/docker-concepts/running-containers/multi-container-applications/  
 Docker compose:
