@@ -22,7 +22,7 @@ docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 If anything goes wrong and you want to debug change to `nodaemon = false` in  `etc/supervisord.conf` and run `bash` in the image
 
 ```
-docker run --rm -it --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag> /bin/bash
+docker run --rm -it -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag> /bin/bash
 root@0d37b0b67d02:/#
 ```
 
