@@ -15,6 +15,9 @@ default*      docker
 
 `docker buildx inspect <builder name>`
 
+
+https://www.google.com/search?q=ai+granting+entitlement+security.insecure+is+not+allowed+by+build+daemon+configuration&sca_esv=e08d367326db4c96&rlz=1C1GCCA_en&sxsrf=AE3TifNg7uyQmRIBCyU20Vgw8Ch_yKo5fQ%3A1749910311904&ei=J4NNaPr-Nu6zhbIPm8qBgQE&ved=0ahUKEwi6rp70i_GNAxXuWUEAHRtlIBAQ4dUDCBA&uact=5&oq=ai+granting+entitlement+security.insecure+is+not+allowed+by+build+daemon+configuration&gs_lp=Egxnd3Mtd2l6LXNlcnAiVmFpIGdyYW50aW5nIGVudGl0bGVtZW50IHNlY3VyaXR5Lmluc2VjdXJlIGlzIG5vdCBhbGxvd2VkIGJ5IGJ1aWxkIGRhZW1vbiBjb25maWd1cmF0aW9uSOQRUKANWLwPcAF4AZABAJgB3QGgAbgEqgEFMC4yLjG4AQPIAQD4AQGYAgGgAg_CAgcQIxiwAxgnwgIKEAAYsAMY1gQYR5gDAIgGAZAGCZIHATGgB6wTsgcAuAcAwgcDMy0xyAcM&sclient=gws-wiz-serp
+
 ```
 The error "granting entitlement security.insecure is not allowed by build daemon configuration" means that the BuildKit daemon, which Docker uses for building images, is not configured to allow the "security.insecure" entitlement. This entitlement is often needed for certain build operations, like using an insecure registry. To resolve this, you need to configure the BuildKit daemon to explicitly allow this entitlement. 
 Here's a breakdown of the issue and how to fix it:
