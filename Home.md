@@ -16,3 +16,7 @@ Docker compose:
 - ...
 - https://docs.docker.com/reference/compose-file/services/
 - https://spacelift.io/blog/docker-compose  
+
+
+Dockerd:
+- https://docs.docker.com/reference/cli/dockerd/ , eg. docker "data-root" config parameter
