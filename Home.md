@@ -16,6 +16,7 @@ Docker compose:
 - ...
 - https://docs.docker.com/reference/compose-file/services/
 - https://spacelift.io/blog/docker-compose  
+- https://docs.docker.com/reference/cli/docker/compose/ full reference docker-compose
 
 
 Dockerd:
