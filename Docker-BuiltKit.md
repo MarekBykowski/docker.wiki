@@ -16,8 +16,6 @@ default*      docker
 `docker buildx inspect <builder name>`
 
 ```
-
-```
 The error "granting entitlement security.insecure is not allowed by build daemon configuration" means that the BuildKit daemon, which Docker uses for building images, is not configured to allow the "security.insecure" entitlement. This entitlement is often needed for certain build operations, like using an insecure registry. To resolve this, you need to configure the BuildKit daemon to explicitly allow this entitlement. 
 Here's a breakdown of the issue and how to fix it:
 Understanding the Problem:
@@ -56,9 +54,6 @@ Code
 
    docker buildx build --builder insecure-builder --allow security.insecure .
 By following these steps, you can configure your BuildKit daemon to allow the security.insecure entitlement and resolve the error you are encountering. Remember that enabling insecure entitlements should be done with caution and only when necessary. 
-```
-
-
 
 $docker buildx inspect default
 Name:   default
@@ -72,10 +67,10 @@ BuildKit version: v0.21.0
 Platforms:        linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, linux/386
 Labels:
  org.mobyproject.buildkit.worker.moby.host-gateway-ip: 172.17.0.1
-```
+
 
 Create a builder with secure entitlement.
-```
+
 docker buildx create --name secure-builder --buildkitd-flags '--allow-insecure-entitlement security.insecure'
 ```
 
