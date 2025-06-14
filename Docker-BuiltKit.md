@@ -13,8 +13,10 @@ default*      docker
  \_ default    \_ default       running   v0.21.0    linux/amd64 (+4), linux/386
 ```
 
+`docker buildx inspect <builder name>`
+
 ```
-$docker buildx inspect  default
+$docker buildx inspect default
 Name:   default
 Driver: docker
 
