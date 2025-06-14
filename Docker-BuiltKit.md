@@ -15,6 +15,12 @@ default*      docker
 
 `docker buildx inspect <builder name>`
 
+Create a builder
+
+```
+docker buildx create --name secure-builder --buildkitd-flags '--allow-insecure-entitlement security.insecure'
+```
+
 
 https://www.google.com/search?q=ai+granting+entitlement+security.insecure+is+not+allowed+by+build+daemon+configuration&sca_esv=e08d367326db4c96&rlz=1C1GCCA_en&sxsrf=AE3TifNg7uyQmRIBCyU20Vgw8Ch_yKo5fQ%3A1749910311904&ei=J4NNaPr-Nu6zhbIPm8qBgQE&ved=0ahUKEwi6rp70i_GNAxXuWUEAHRtlIBAQ4dUDCBA&uact=5&oq=ai+granting+entitlement+security.insecure+is+not+allowed+by+build+daemon+configuration&gs_lp=Egxnd3Mtd2l6LXNlcnAiVmFpIGdyYW50aW5nIGVudGl0bGVtZW50IHNlY3VyaXR5Lmluc2VjdXJlIGlzIG5vdCBhbGxvd2VkIGJ5IGJ1aWxkIGRhZW1vbiBjb25maWd1cmF0aW9uSOQRUKANWLwPcAF4AZABAJgB3QGgAbgEqgEFMC4yLjG4AQPIAQD4AQGYAgGgAg_CAgcQIxiwAxgnwgIKEAAYsAMY1gQYR5gDAIgGAZAGCZIHATGgB6wTsgcAuAcAwgcDMy0xyAcM&sclient=gws-wiz-serp
 
