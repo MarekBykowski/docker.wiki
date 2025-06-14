@@ -29,3 +29,9 @@ Platforms:        linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, l
 Labels:
  org.mobyproject.buildkit.worker.moby.host-gateway-ip: 172.17.0.1
 ```
+
+Create a builder with secure entitlement.
+```
+docker buildx create --name secure-builder --buildkitd-flags '--allow-insecure-entitlement security.insecure'
+```
+
