@@ -1,10 +1,10 @@
 We have built the ARM development system using the Docker containerization. We have in total 3x containers. We can compose any eco-system based on it, that is a system comprising a container 1st and 2nd or 1st and 3rd or all of the 3x. Within the system the containers communicate over a dedicated network. The eco-system can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though. Each image runs `Ubuntu 22.04 LTS`. 
 
-The SW stack for the `a55` and `imx` is built using Yocto so that the sizes of images containing it are rather large. I noted the sizes of the images below. 
+The 3x containers are:
 
-- `armds` image contains `armds`. We connect it using `IRIS` to the container running `a55`. Its size is ~10GB
-- `a55` image is fully fledged system with the `fvp-aem Cortex-A55` simulator + SW stack Yocto built. It is ~55GB
-- `imx` includes SW stack Yocto built for NXP imx93 but no simulator in it. The only simulator available is AVH that has limitations. However we have validated the SW against AVH. It is size is ~81GB
+- `armds` image contains `armds`. We connect it using `IRIS` to the container running `a55`
+- `fvp-base` image is fully fledged system with armv8.2-a simulator + SW stack Yocto built
+- `fvp-base-arm32` contains armv8.2-a simulator run in `aarch32` + SW ready to be run on it
  
 ## Eco-system with `armds` and `a55`
 
@@ -15,18 +15,22 @@ The containers talk to each other over a dedicated network `network1` so that yo
 title: HOST
 ---
 graph TD;
-    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|creates|C{{container:armds}};
-    B[image:marekbykowski/ubuntu-vnc:22.04-aem-a55]-->|creates|D{{container:a55}};
-    C<-->|uses|E[network:network1]
-    D<-->|uses|E
+    A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|creates|D{{container:armds}};
+    B[image:marekbykowski/ubuntu-vnc:22.04-fvp-base]-->|creates|E{{container:fvp-base}};
+    C[image:marekbykowski/ubuntu-vnc:22.04-fvp-base-arm32]-->|creates|F{{container:fvp-base-arm32}};
+    D<-->|uses|[network:network1]
+    E<-->|uses|[network:network1]
+    F<-->|uses|[network:network1]
 subgraph static
       A
       B
+      C
     end
     subgraph alive
-      C
       D
       E
+      F
+      G
     end
 ```
 
