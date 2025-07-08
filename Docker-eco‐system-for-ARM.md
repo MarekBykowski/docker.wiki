@@ -18,9 +18,9 @@ graph TD;
     A[image:marekbykowski/ubuntu-vnc:22.04-armds]-->|creates|D{{container:armds}};
     B[image:marekbykowski/ubuntu-vnc:22.04-fvp-base]-->|creates|E{{container:fvp-base}};
     C[image:marekbykowski/ubuntu-vnc:22.04-fvp-base-arm32]-->|creates|F{{container:fvp-base-arm32}};
-    D<-->|uses|[network:network1]
-    E<-->|uses|[network:network1]
-    F<-->|uses|[network:network1]
+    D<-->|uses|G[network:network1]
+    E<-->|uses|G
+    F<-->|uses|G
 subgraph static
       A
       B
