@@ -58,7 +58,8 @@ docker compose -f <compose file> down
 
 ### Build a system `armds` + `a55` from zero
 
-You just need to run two commands. Note ☝️  `Docker compose` will try to download ~100G from the internet.
+Pre-requisite: you need to have Docker installed https://docs.docker.com/engine/install/.
+It is super easy to acquire it all. You just need to run two commands. Note ☝️  `Docker compose` will try to download ~100G from the internet.
 ```
 curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55.yml
 docker compose -f compose-armds-a55.yml up
