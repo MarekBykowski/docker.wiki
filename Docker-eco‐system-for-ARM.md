@@ -1,4 +1,4 @@
-[Note, this wiki is alive. Some info in here may get outdated but the idea remains valid]
+[Note, this wiki is alive. Some info in here may get outdated as the environment grows and gets changed]
 
 We have built the ARM development system using the Docker containerization. The eco-system is based on one container with `armds` connecting to a number of containers with an ARM platform model of interest over a dedicated `Docker` network. The eco-system can be customized based on a startup Docker compose file, namely it shall have one `armds` container and one through multiple ARM platform models the `armds` connects to differentiated based on an IP and port of the container with a platform model. 
 
