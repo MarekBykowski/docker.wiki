@@ -4,9 +4,9 @@ We have built the ARM development system using the Docker containerization. The 
 
 A sample eco-system may consist: 
 
-- `armds`. `armds` uses an `IRIS` protocol over network to connect to the container running a platform model
-- `fvp-base`. armv8.2-a simulator running SW stack `Yocto` built
-- `fvp-base-arm32`. armv8.2-a simulator in `aarch32` running SW ready `Yocto` built
+- `armds`. `armds` uses an `IRIS` protocol over network to connect to a container running a platform model. `armds` requires licensing but the absolute benefit of it that you license only once the container running `armds` and can use it to debug the arbitrary number of platform models 
+- `fvp-base`. armv8.2-a simulator running `Yocto` SW stack
+- `fvp-base-arm32`. armv8.2-a simulator in `aarch32` running SW built from `Yocto`
  
 ## Eco-system with `armds` and `a55`
 
