@@ -1,12 +1,12 @@
 [Note, this wiki is alive. Some info in here may get outdated but the idea remains valid]
 
-We have built the ARM development system using the Docker containerization. The eco-system is based on one container with `armds` connecting to a number of containers with an ARM platform model of interest over a dedicated `Docker` network. Out eco-system can be customized based on a startup Docker compose file. It has one `armds` container talking to one or multiple ARM platform models differentiated based on an IP and port (a socket) of the container with a platform model. 
+We have built the ARM development system using the Docker containerization. The eco-system is based on one container with `armds` connecting to a number of containers with an ARM platform model of interest over a dedicated `Docker` network. The eco-system can be customized based on a startup Docker compose file, namely it shall have one `armds` container and one through multiple ARM platform models the `armds` connects to differentiated based on an IP and port of the container with a platform model. 
 
-A sample eco-system may consist: 
+For example a sample eco-system may comprise: 
 
-- `armds`. `armds` uses an `IRIS` protocol over network to connect to a container running a platform model. `armds` requires licensing but the absolute benefit of it that you license only once the container running `armds` and can use it to debug the arbitrary number of platform models 
-- `fvp-base`. armv8.2-a simulator running `Yocto` SW stack
-- `fvp-base-arm32`. armv8.2-a simulator in `aarch32` running SW built from `Yocto`
+- `armds`. `armds` uses an `IRIS` protocol over network to connect to a container or containeres running a platform model. `armds` requires licensing but the absolute benefit of it is that you license the `armds` only once and use it against a number of platform models 
+- `fvp-base`. It runs armv8.2-a simulator with `Yocto` built SW stack on it
+- `fvp-base-arm32`. It has armv8.2-a simulator in `aarch32` running `Yocto` SW on it
  
 ## Eco-system with `armds` and `a55`
 
