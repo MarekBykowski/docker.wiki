@@ -56,7 +56,7 @@ Tear it all down. On a terminal scheduled `Docker compose` you can simply `Ctrl+
 docker compose -f <compose file> down
 ```
 
-### Build a system `armds` + `a55` from zero
+### Build a system with `armds` and `a55` from pristine
 
 [Pre-requisite: you need to have Docker installed https://docs.docker.com/engine/install/]  
 It is super easy to acquire it all. You just need to run two commands. Note ☝️  `Docker compose` will try to download ~100G from the internet.
