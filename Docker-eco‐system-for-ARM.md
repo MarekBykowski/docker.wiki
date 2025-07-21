@@ -1,16 +1,16 @@
 [Note, this wiki is alive. Some info in here may get outdated but the idea remains valid]
 
-We have built the ARM development system using the Docker containerization. We have in total 3x containers. We can compose any eco-system based on it, that is a system comprising a container 1st and 2nd or 1st and 3rd or all of the 3x. Within the system the containers communicate over a dedicated network. The eco-system can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though. Each image runs `Ubuntu 22.04 LTS`. 
+We have built the ARM development system using the Docker containerization. The eco-system is based on one container with `armds` connecting to a number of containers with an ARM platform model of interest over a dedicated `Docker` network. Out eco-system can be customized based on a startup Docker compose file. It has one `armds` container talking to one or multiple ARM platform models differentiated based on an IP and port (a socket) of the container with a platform model. 
 
-The 3x containers are:
+A sample eco-system may consist: 
 
-- `armds` image contains `armds`. We connect it using `IRIS` to the container running `a55`
-- `fvp-base` image is fully fledged system with armv8.2-a simulator + SW stack Yocto built
-- `fvp-base-arm32` contains armv8.2-a simulator run in `aarch32` + SW ready to be run on it
+- `armds`. `armds` uses an `IRIS` protocol over network to connect to the container running a platform model
+- `fvp-base`. armv8.2-a simulator running SW stack `Yocto` built
+- `fvp-base-arm32`. armv8.2-a simulator in `aarch32` running SW ready `Yocto` built
  
 ## Eco-system with `armds` and `a55`
 
-The containers talk to each other over a dedicated network `network1` so that you can do `ssh` or `vnc` to each other. For development we run `armds` debugger on the `armds` container and connect over `IRIS` to `FVP AEM Cortex-A55` on the container `a55`. The SW stack aka the BSP components for A55 is built using Yocto. The SW runs on the `FVP AEM Cortex-A55` simulator available free of charge from ARM.
+The containers talk to each other over a dedicated network `network1` so that you can do `ssh` or `vnc` to each other. `armds` container contains an `armds` debugger and connects to `a55` container over `IRIS`. The BSP components for A55 are built using Yocto.
 
 ```mermaid
 ---
