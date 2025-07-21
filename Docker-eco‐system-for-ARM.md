@@ -38,26 +38,6 @@ subgraph static
 
 ## Create container eco system
 
-### `bash` way
-
-Please **forget of it** and move onto the [Docker compose](#docker-compose) below. Left is for the archive purpose.
-
-Create network `network1` and connect multiple containers to it
-``` 
-docker network create --driver=bridge network1
-docker run --rm --name imx-yocto -p 7660:22 -p 7661:5900 -p 7662:6080 --network network1 --hostname imx-yocto --privileged -e XRES=1920x966x24  marekbykowski/ubuntu-vnc:22.04-imx-yocto-artifacts & 
-docker run --rm --name armds -p 8660:22 -p 8661:5900 -p 8662:6080 --network network1 --hostname armds --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-armds &
-docker run --rm --name a55 -p 9660:22 -p 9661:5900 -p 9662:6080 --network network1 --hostname a55  --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-aem-a55 &
-```
-
-### Docker compose
-
-First check if you have `Docker compose`
-```
-$ docker compose version
-Docker Compose version v2.35.1
-```
-
 Download `Docker compose` files from `gihub`
 ```
 curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55.yml
