@@ -1,3 +1,5 @@
+[Note, this wiki is alive. Some info in here may get outdated but the idea remains valid]
+
 We have built the ARM development system using the Docker containerization. We have in total 3x containers. We can compose any eco-system based on it, that is a system comprising a container 1st and 2nd or 1st and 3rd or all of the 3x. Within the system the containers communicate over a dedicated network. The eco-system can run any OS, tested on Linux Ubuntu and CentOS and Windows, not MAC though. Each image runs `Ubuntu 22.04 LTS`. 
 
 The 3x containers are:
@@ -76,7 +78,7 @@ docker compose -f <compose file> down
 
 ### Build a system `armds` + `a55` from zero
 
-You just need to run two commands. Note ☝️  `Docker compose` will try to download ~65BG from the internet.
+You just need to run two commands. Note ☝️  `Docker compose` will try to download ~100G from the internet.
 ```
 curl -LO https://raw.githubusercontent.com/MarekBykowski/docker/refs/heads/arm/compose-armds-a55.yml
 docker compose -f compose-armds-a55.yml up
