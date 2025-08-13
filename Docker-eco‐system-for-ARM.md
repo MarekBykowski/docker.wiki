@@ -1,6 +1,10 @@
 [Note, this wiki is alive. Some info in here may get outdated as the environment grows and gets changed]
 
-We have built the pre-silicon ARM development system using `Docker` containerization. The eco-system comprises one container containing `armds`, a debug and trace hardware, connecting to a number of containers with the ARM platform models based on `IP` and `port` number over an `IRIS` protocol. The eco-system can be customized based on a startup Docker compose file, namely it may have one `armds` container and one through multiple ARM platform models `armds` connects to differentiated based on an IP and port of the container with a platform model. 
+We have built a pre-silicon ARM development system using `Docker` containerization refered to as a `Docker` eco-system.
+
+It comprises one container with an `armds` debugger and a number of containers running a different ARM platform model. `armds` connects to platform model based on an `IP` address and `port` number over an `IRIS` protocol. 
+
+The eco-system can be effort-less tailored based on a startup Docker compose file, that is in minutes you can have an `eco-system` 
 
 For example a sample eco-system may comprise: 
 
