@@ -8,6 +8,13 @@ For example a sample eco-system may comprise:
 - `fvp-base`. It runs armv8.2-a simulator with `Yocto` built SW stack on it
 - `fvp-base-arm32`. It has armv8.2-a simulator in `aarch32` running `Yocto` SW on it
  
+## Benefits
+
+- facilitate building the hub of excellence for ARM based products from IoT, Automotive through Network Communcations Processors and Server Machines
+- build up the competences, facilitate pre-silicon development, suport pre-sales 
+- gain expertiss contributing to SoC based open-sources, such as Linux kernel, arm-trusted-firmware, U-Boot, Yocto 
+- teach and propaggate knowhow to others
+
 ## Eco-system with `armds` and `a55`
 
 The containers talk to each other over a dedicated network `network1` so that you can do `ssh` or `vnc` to each other. `armds` container contains an `armds` debugger and connects to `a55` container over `IRIS`. The BSP components for A55 are built using Yocto.
