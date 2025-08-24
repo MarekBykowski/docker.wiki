@@ -6,11 +6,11 @@ The system is deployed as one container with an `armds` debugger (a debug and tr
 
 The eco-system can be effort-less scale from emulating a single or two models to a multiple of them with use of a Docker compose file.
 
-For example a sample eco-system may comprise: 
+For example an eco-system may comprise: 
 
 - `armds`. `armds` uses an `IRIS` protocol over network to connect to a container or containeres running a platform model. `armds` requires licensing but the absolute benefit of it is that you license the `armds` only once and use it against a number of platform models 
-- `fvp-base`. It runs armv8.2-a simulator with `Yocto` built SW stack on it
-- `fvp-base-arm32`. It has armv8.2-a simulator in `aarch32` running `Yocto` SW on it
+- `fvp-base`. It runs armv8.2-a simulator running `Yocto` built SW aka all the BSP components
+- `fvp-base-arm32`. It has armv8.2-a simulator in `aarch32` running `Yocto`
  
 ## Benefits
 
