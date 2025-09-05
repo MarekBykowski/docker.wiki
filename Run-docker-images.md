@@ -1,4 +1,4 @@
-### Generic
+## Generic
 
 Detach `-d` (no prompt offered) with terminal `-t` and keep alive `-i`, `-p` to `ssh` using `6666`
 ```
@@ -10,9 +10,9 @@ Same but `do not` detach (prompt terminal is offered)
 docker run --rm -it -p 6666:22 --privileged <image>:<tag>
 ```
 
-### Specific with GUI
+## Specific with GUI
 
-#### Docker image with `ssh`, `vnc` and `novnc`
+### Docker image with `ssh`, `vnc` and `novnc`
 
 I have images, [Docker hub](https://hub.docker.com/repository/docker/marekbykowski/ubuntu-vnc), with `ssh`, `vnc` and `novnc`. They run [supervise](https://supervisord.org/). They run respectively `ssh` port `6660`, `vnc` port `6661`, `novnc` port `6662`. `ctrl+c` to exit from the image. 
 ```
@@ -26,14 +26,14 @@ docker run --rm -it -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<t
 root@0d37b0b67d02:/#
 ```
 
-#### Screen resolution over `vnc` (or `novnc`)
+### Screen resolution over `vnc` (or `novnc`)
 
 Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For better fit I typically run it with 1920x966x24
 ```
 docker run --rm -name <container_name> -p <ssh_host_port>:<ssh_image_port> -p <vnc_host_port>:<vnc_image_port> -p <novnc_host_port>:<novnc_image_port> -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 
-**Typically I'll run this command for my Docker**
+> Typically I'll run this command for my Docker
 
 Run image `marekbykowski/ubuntu-vnc:22.04-marek` in container `marek`
 ```
@@ -80,7 +80,7 @@ Color Depth: [says X.Org](https://www.x.org/archive/current/doc/man/man1/Xvfb.1.
   24-bit: Offers 16,777,216 colors, providing a more realistic color representation
 ```
 
-#### Connect to `vnc` on a remote server
+## Connect to `vnc` on a remote server
 
 If you happen to be running the `image` on a remote server, you may want to forward the ports to access `ssh`, `vnc`, and `novnc`.  
 
