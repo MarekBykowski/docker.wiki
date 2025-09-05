@@ -33,9 +33,11 @@ Docker env variable `XRES` is a screen resolution (default is 1280x800x24). For 
 docker run --rm -name <container_name> -p <ssh_host_port>:<ssh_image_port> -p <vnc_host_port>:<vnc_image_port> -p <novnc_host_port>:<novnc_image_port> -e XRES=1920x966x24 --privileged <image>:<tag>
 ```
 
+**Typically I'll run this command for my Docker**
+
 Run image `marekbykowski/ubuntu-vnc:22.04-marek` in container `marek`
 ```
-docker run --rm --name marek -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
+docker run --rm --name marek --hostname my-docker -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
 ```
 
 Create network `network1` and connect container `marek` to it
