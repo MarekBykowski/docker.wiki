@@ -19,7 +19,7 @@ I have images, [Docker hub](https://hub.docker.com/repository/docker/marekbykows
 docker run --rm -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag>
 ```
 
-If anything goes wrong and you want to debug change in `etc/supervisord.conf` to `nodaemon = false` and run `bash` with the image
+If anything goes wrong and you want to debug change in `etc/supervisord.conf` to `nodaemon = false`, build with `--no-cache` and run `bash` command to the image
 
 ```
 docker run --rm -it -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged <image>:<tag> /bin/bash
