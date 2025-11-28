@@ -1,4 +1,4 @@
-# Installing Vim on Windows, Adding It to PATH, and Running a PowerShell Script
+Installing Vim on Windows, Adding It to PATH, and Running a PowerShell Script
 
 ## 1. Install Vim Using Winget
 `winget install vim.vim`
