@@ -1,3 +1,5 @@
+_This howto tells how to run my customized docker image in Windows. May not be suitable for others_
+
 Installing Vim on Windows, Adding It to PATH, and Running a PowerShell Script
 
 1. Pull image
