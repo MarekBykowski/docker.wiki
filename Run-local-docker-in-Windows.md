@@ -6,19 +6,26 @@ docker pull marekbykowski/ubuntu-vnc:22.04-marek
 ```
 
 2. Install Vim Using Winget
-`winget install vim.vim`
+```
+winget install vim.vim
+```
 
 3. Add Vim to the SYSTEM PATH
-`setx /M PATH "$($env:PATH);C:\Program Files\Vim\vim91"`
+```
+setx /M PATH "$($env:PATH);C:\Program Files\Vim\vim91"
+```
 
 Then close all PowerShell windows and open a new one.  
-Verify with: `where vim`
+Verify with: 
+```where vim```
 
 4. Create a PowerShell Script Using Vim
 Open a script file:  
-`vim docker_run.ps1`
+```
+vim docker_run.ps1
+```
 
-The paste
+Then paste
 ```
 docker run --rm --name marek --hostname my-docker -p 6660:22 -p 6661:5900 -p 6662:6080 --privileged -e XRES=1920x966x24 marekbykowski/ubuntu-vnc:22.04-marek
 ```
