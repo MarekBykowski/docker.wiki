@@ -26,3 +26,10 @@ Remove all the containers
 ```
 docker rm $(docker ps -a -q)
 ```
+
+### Remove builder cache
+
+If you want pristine build run
+```
+docker builder prune --all
+```
