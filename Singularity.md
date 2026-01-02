@@ -55,7 +55,7 @@ Singularity is not "polluting" `$HOME` — it is writing into the directory you 
 strace -f -e trace=mkdir,mkdirat,openat   singularity build test.sif docker://alpine 2>&1 | grep build-tem
 ```
 
-#### What it is used for?
+#### What Singularity uses the temp for?
 
 During a build Singularity must:
   - Unpack Docker layers or base image
