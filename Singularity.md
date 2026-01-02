@@ -18,6 +18,8 @@ Singularity will:
 You decide whether to:
 ```
 singularity run myimage.sif     # runs supervisord
+# Error: Can't drop privilege as nonroot user
+# For help, use /usr/bin/supervisord -h
 ```
 
 or:
