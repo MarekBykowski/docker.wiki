@@ -1,6 +1,6 @@
 ### Export the Docker image
 ```
-docker save myimage:tag -o myimage.tar
+docker save myimage:local -o myimage.tar
 ```
 This creates a portable archive of your local image.
 
