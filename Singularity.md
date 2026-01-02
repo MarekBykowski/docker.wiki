@@ -34,9 +34,15 @@ sudo: effective uid is not 0, is /usr/bin/sudo on a file system with the 'nosuid
 Singularity> 
 ```
 
-Singularity does not give you root. `sudo` cannot elevate privileges. This is intentional. What you should do next (practical advice) if you need more packages:
+`Singularity` does not give you root. `sudo` cannot elevate privileges. This is intentional. What you should do next (practical advice) if you need more packages:
   - Add them to your Dockerfile
   - docker build
   - docker `save ...` 
 
 Do not try to fix `sudo`.
+
+### Persist data across runs
+
+`Singularity` images (.sif) are `immutable`. By default, `Singularity` bind-mounts your real `$HOME`. Any changes written to `$HOME` persist across runs and reboots.
+
+Singularity is not "polluting" `$HOME` — it is writing into the directory you launched it from, because that directory is already part of your home and is visible to the container.
