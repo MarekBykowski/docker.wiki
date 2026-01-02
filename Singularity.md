@@ -8,3 +8,19 @@ This creates a portable archive of your local image.
 ```
 singularity build myimage.sif docker-archive://myimage.tar
 ```
+
+Singularity will:
+  - Preserve filesystem
+  - Preserve CMD / ENTRYPOINT
+
+### Run
+
+You decide whether to:
+```
+singularity run myimage.sif     # runs supervisord
+```
+
+or:
+```
+singularity shell myimage.sif   # interactive, no services
+```
