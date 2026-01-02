@@ -34,7 +34,7 @@ sudo: effective uid is not 0, is /usr/bin/sudo on a file system with the 'nosuid
 Singularity> 
 ```
 
-Singularity does not give you root. `sudo` cannot elevate privileges. This is intentional. What you should do next (practical advice I) if you need more packages:
+Singularity does not give you root. `sudo` cannot elevate privileges. This is intentional. What you should do next (practical advice) if you need more packages:
   - Add them to your Dockerfile
   - docker build
   - docker `save ...` 
