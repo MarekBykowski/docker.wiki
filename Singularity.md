@@ -46,3 +46,7 @@ Do not try to fix `sudo`.
 `Singularity` images (.sif) are `immutable`. By default, `Singularity` bind-mounts your real `$HOME`. Any changes written to `$HOME` persist across runs and reboots.
 
 Singularity is not "polluting" `$HOME` — it is writing into the directory you launched it from, because that directory is already part of your home and is visible to the container.
+
+### Hard defaults
+
+strace -f -e trace=mkdir,mkdirat,openat   singularity build test.sif docker://alpine 2>&1 | grep build-tem
