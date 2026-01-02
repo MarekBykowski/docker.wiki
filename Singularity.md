@@ -43,9 +43,7 @@ Do not try to fix `sudo`.
 
 ### Persist data across runs
 
-`Singularity` images (.sif) are `immutable`. By default, `Singularity` bind-mounts your real `$HOME`. Any changes written to `$HOME` persist across runs and reboots.
-
-Singularity is not "polluting" `$HOME` — it is writing into the directory you launched it from, because that directory is already part of your home and is visible to the container.
+`Singularity` images (.sif) are `immutable`. By default, `Singularity` bind-mounts your real `$HOME`. However Singularity is not "polluting" `$HOME` — it is writing into the directory you launched it from, because that directory is already part of your home and is visible to the container. Any changes written there persist across runs and reboots. 
 
 ### Hard defaults
 
