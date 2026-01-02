@@ -49,4 +49,29 @@ Singularity is not "polluting" `$HOME` — it is writing into the directory you 
 
 ### Hard defaults
 
+#### Where is the temp?
+
+```
 strace -f -e trace=mkdir,mkdirat,openat   singularity build test.sif docker://alpine 2>&1 | grep build-tem
+```
+
+#### What it is used for?
+
+During a build Singularity must:
+  - Unpack Docker layers or base image
+  - Merge them into a single flat root filesystem
+  - Apply ownership, permissions, metadata
+  - Create the final SIF file
+
+This cannot be done in place.
+
+So Singularity creates:
+```
+TMPDIR/
+└── build-temp-XXXX/
+    └── rootfs/
+        ├── bin/
+        ├── usr/
+        ├── lib/
+        └── home/...
+```
