@@ -24,5 +24,19 @@ For help, use /usr/bin/supervisord -h
 
 or:
 ```
-singularity shell myimage.sif   # interactive, no services
+$ singularity shell myimage.sif   # interactive, no services
+Singularity> ls
+apt.conf  config  Dockerfile  etc  gh_2.69.0_linux_amd64.deb  myimage.sif  myimage.tar  run.sh
+Singularity> id
+uid=1010(mbykowsx) gid=1010(mbykowsx) groups=1010(mbykowsx),10(uucp),36(kvm),978(docker)
+Singularity> sudo apt-get update
+sudo: effective uid is not 0, is /usr/bin/sudo on a file system with the 'nosuid' option set or an NFS file system without root privileges?
+Singularity> 
 ```
+
+Singularity does not give you root. `sudo` cannot elevate privileges. This is intentional What you should do next (practical advice)? If you need more packages:
+  - Add them to your Dockerfile
+  - docker build
+  - docker save singularity build docker-archive://
+
+Do not try to fix sudo.
