@@ -1,3 +1,7 @@
+### The aim is to convert docker to singularity on systems where root is not available
+
+Dockerfile → Docker image → Singularity .sif → run with singularity exec/shell
+
 ### Export the Docker image
 ```
 docker save myimage:local -o myimage.tar
