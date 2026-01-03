@@ -2,7 +2,7 @@
 
 Purpose:  
  - rootless systems
- - where Singulairyt is preferred
+ - where `Singularity` is preferred
 
 #### Conversion process
 
