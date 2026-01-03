@@ -110,3 +110,15 @@ TMPDIR/
         ├── lib/
         └── home/...
 ```
+
+### Why your PATH disappeared in the container set in Host
+
+When Singularity starts an interactive shell (shell) it sanitizes PATH unless explicitly told otherwise. To fix:
+
+```
+singularity shell \
+  --no-home \
+  --bind $PWD/container_home:$PWD \
+  --env PATH="$PATH" \
+  mbykowsx-b2b_ubuntu.sif
+```
