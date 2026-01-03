@@ -1,4 +1,8 @@
-### The aim is to convert docker to singularity on systems where root is not available
+### The aim is to convert docker to singularity
+
+Purpose:  
+ - rootless systems
+ - where Singulairyt is preferred
 
 #### Conversion process
 
