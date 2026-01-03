@@ -1,6 +1,35 @@
 ### The aim is to convert docker to singularity on systems where root is not available
 
+#### Conversion process
+
+```
 Dockerfile → Docker image → Singularity .sif → run with singularity exec/shell
+```
+#### Executive summary
+
+After conversion to Singularity, host ↔ container permissions are governed entirely by the host UID/GID.
+Dockerfile users, USER, chown, and root ownership do not grant privileges at runtime.
+
+#### What happens to file ownership during conversion?
+
+Inside the Docker image (before conversion)
+
+In Docker:
+  - Files may be owned by:
+    - root:root
+    - user:group created in Dockerfile
+  - Docker runtime:
+    - Often runs as root
+    - Can switch users (USER foo)
+    - Can chown freely
+
+During conversion to Singularity (docker-archive://)
+  - Singularity:
+    - Preserves metadata inside the image: 
+      - UID GID mode bits
+      - BUT the resulting .sif is: read-only mounted with nosuid,nodev
+
+So metadata is kept, but cannot be used to escalate privileges.
 
 ### Export the Docker image
 ```
