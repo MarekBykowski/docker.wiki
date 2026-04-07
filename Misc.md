@@ -24,4 +24,6 @@ docker exec "$c1" sh -c "$cmd" | tr '\0' '\n' > s1.txt
 docker exec "$c2" sh -c "$cmd" | tr '\0' '\n' > s2.txt
 
 diff -u s1.txt s2.txt
+EOF
+chmod +x ./comp-dir-container.sh
 ```
