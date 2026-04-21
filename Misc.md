@@ -1,3 +1,14 @@
+Where are the images?
+```
+docker info -f '{{ .DockerRootDir}}'
+```
+
+Validate config file
+```
+dockerd --validate --config-file=/etc/docker/daemon.json
+```
+
+
 Copy files from a container to the host
 ```
 docker cp <containerId>:/file/path/within/container /host/path/target
